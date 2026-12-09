@@ -1,10 +1,10 @@
 {
   "format": 1,
   "name": "Our mod pack",
-  "version": "2.11",
+  "version": "2.12",
   "gameVersion": "1.03",
   "notes": "Update on grade exchange for pristine",
-  "published": "2026-11-22T17:41:27.648Z",
+  "published": "2026-12-09T19:34:50.880Z",
   "baseline": "2ee219d0-b871-42b6-b82a-c575561486d7",
   "mods": [
     {
@@ -202,17 +202,6 @@
       }
     },
     {
-      "id": "nexus-867",
-      "name": "Collection Tracker",
-      "version": "3.1.4",
-      "sha256": "bc597b3252bced08b199b7ef4557c05a79f306a6a465c7f79ccd45f9f4df1512",
-      "size": 728170595,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/evBQiAgZ#Uk_A8lUtV5BEh1fMjlyY0FlUeJa0kSWg-luejGRqPZQ"
-      }
-    },
-    {
       "id": "004-mimikyuplushie-prefabloader",
       "name": "004_MimikyuPlushie_prefabloader",
       "version": "1",
@@ -279,17 +268,6 @@
       }
     },
     {
-      "id": "qol-upgrades",
-      "name": "Upgrades",
-      "version": "1.0.5",
-      "sha256": "6b181ff42c9b7ff9f9fe05dcf5ec054fb1d1324e0cc8558288f781b2d349df27",
-      "size": 3215277,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/LqxhzIYS#hPGRt58oQetjSBB6QTvfR2y7jBU4xBPKaXmk_kW2AbA"
-      }
-    },
-    {
       "id": "nexus-1734",
       "name": "MyCurio Products",
       "version": "1.0.10",
@@ -332,72 +310,6 @@
       "source": {
         "type": "mega",
         "url": "https://mega.nz/file/qyhAzSRR#Qu8Yl0Y3WIEKhcoQHlobJpQz87dc_gCoE_gTeTEDXiU"
-      }
-    },
-    {
-      "id": "qol-pallet-delivery",
-      "name": "Pallet Delivery",
-      "version": "1.2.5",
-      "sha256": "aca2be5b5fcbbc32ff8f772fdfb49922a77625ce686e80336a876fd36ea5c8fb",
-      "size": 107680,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/H3QRCYZK#SiltnJhR41VEUvadLmGuCN4EbQSAfxQw8W85RycuFmc"
-      }
-    },
-    {
-      "id": "qol-purchase-overhaul",
-      "name": "Purchase Overhaul",
-      "version": "1.3.6",
-      "sha256": "da6c5fd2808168a4643b08373e676c27fa511c49947ec7cef300f2af36b98793",
-      "size": 357686,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/OyxgFL4D#IMRHer-bv8ldku_E8cMfd05xJhm4iUFQ4vJmr6VEGII"
-      }
-    },
-    {
-      "id": "qol-coop",
-      "name": "QOL Co-op",
-      "version": "1.0.8",
-      "sha256": "9a8b4b9d25773eebb02d32f7ee21494473906a594ba0fff8d36fdae197b45d3c",
-      "size": 964211,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/T3w1XCbZ#VPkt0-39dHTm6J8ct3O6Dr95m0vjjkjtrX27DoipNYc"
-      }
-    },
-    {
-      "id": "qol-shopos",
-      "name": "QOL ShopOS",
-      "version": "1.2.4",
-      "sha256": "0102b5c6723cd4c035511dffdab66ac0ca376ba98dd6fc900143276e36f45500",
-      "size": 22194903,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/TugQ3CxI#k_jCD2UMIj6GwZj0gjc9nl_tXO_m_iPdiAbkb-35PXs"
-      }
-    },
-    {
-      "id": "qol-upstairs",
-      "name": "Upstairs",
-      "version": "1.4.11",
-      "sha256": "504b88e8ec2872a2031b54b0c36f2a93ceb2ad34c759d618a0876b521fe4f7b7",
-      "size": 644002,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/nrRzRDqK#vr86iQK5nFc6HQQzSi-Bw0oqRFQUME7cU9uidMt2LSY"
-      }
-    },
-    {
-      "id": "qol-events-weather",
-      "name": "QOL Events & Weather",
-      "version": "1.0.4",
-      "sha256": "d2083f87fce362f6467cca181ead27b297d406f9a782fa472afd141a98ad8fad",
-      "size": 4982490,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/a3phxCIS#MEPZZXr8K89hLpi5EHTh9nxdXnQHpyf3nROd3nJY-p4"
       }
     },
     {
@@ -724,39 +636,6 @@
       }
     },
     {
-      "id": "qol-build",
-      "name": "Build",
-      "version": "1.0.10",
-      "sha256": "526a0f5e8136fb2d344a1bdb812467d423e21d1dc962b333cc1dce9e4a90a42e",
-      "size": 94711,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/z2QmEZxT#TkDCKIpnWtOzt6soNfmsH_OgYxVscGWqudjoCCmO5us"
-      }
-    },
-    {
-      "id": "qol-furniture-overhaul",
-      "name": "Furniture Overhaul",
-      "version": "1.7.14",
-      "sha256": "8f9ec4c31a2e0c4b72b0c6477c690407f30f1f5442709564c6f72947b02a1e7f",
-      "size": 12330442,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/26YAWK5R#I1YPHY_mEnv8icHyv1ahqnlgRxhrfgltJ4m9rK4NQn8"
-      }
-    },
-    {
-      "id": "qol-cardgrade-overhaul",
-      "name": "CardGrade Overhaul",
-      "version": "1.2.7",
-      "sha256": "04788da67d4e787feb58c74536a57542c3c73272676d40fb3a736666935b60ae",
-      "size": 4804922,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/OiJlmBab#9JJu5wBT5dRPHr2vbJZSTS55qhkVWwpF7KUm3TuRadM"
-      }
-    },
-    {
       "id": "nexus-1831-8751",
       "name": "XYP - Black Star Promos and Collections",
       "version": "1.1.1",
@@ -829,17 +708,6 @@
       "source": {
         "type": "mega",
         "url": "https://mega.nz/file/KvRG0IQZ#xhvCm7qkKZaWoNR4dzl-S71DCvTvPX_u_sK9zYv_eUc"
-      }
-    },
-    {
-      "id": "qol-grading-company",
-      "name": "QOL Grading Company",
-      "version": "1.2.1",
-      "sha256": "e2bfb2fd152b9a9be140d947c2f0e3be1bdd4145e76fb3bc8ee7c0b311bfe9f4",
-      "size": 24553889,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/yi4ATLxS#SMUOxCmiCT2OQobkYQpCfafhw3ifp6kgd9kpb_pCAtc"
       }
     },
     {
@@ -970,6 +838,186 @@
       "source": {
         "type": "mega",
         "url": "https://mega.nz/file/yuBDEBBL#-UeYSXJQ0lIhyeVAcjWmKWOmke_iQPXsGfuScDMH2rU"
+      }
+    },
+    {
+      "id": "nexus-2018",
+      "name": "Top-Down Build View - Layout QoL",
+      "version": "1.6.1",
+      "fileName": "LayoutQoL 1.6.1",
+      "fileCategory": "MAIN",
+      "group": "Top-Down Build View - Layout QoL",
+      "nexusMod": 2018,
+      "sha256": "c100214b872285da4357697ee8e01ee3e90d10bed3afb989b0f8453943028cd2",
+      "size": 240952,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/2nhBnIpD#DfxLzN9K6z3cSpm2CLurgKxUdul1oLJxuiIQh0JPkBc"
+      }
+    },
+    {
+      "id": "qol-storage-auctions",
+      "name": "QOL Storage Auctions",
+      "version": "1.0.1",
+      "sha256": "9631e41d483e215a156ef49feced0dc6bcb942c1d669ffe17bee02a532f732fc",
+      "size": 225489075,
+      "source": {
+        "type": "qol",
+        "id": "storage-auctions"
+      }
+    },
+    {
+      "id": "qol-qol-christmas",
+      "name": "QOL Christmas",
+      "version": "1.0.0",
+      "sha256": "fc31f0cc6c03aafa3f283d742ac9d682e3bdc75512cc3c5274d0a2eeede4505f",
+      "size": 46001274,
+      "source": {
+        "type": "qol",
+        "id": "qol-christmas"
+      }
+    },
+    {
+      "id": "qol-furniture-overhaul",
+      "name": "Furniture Overhaul",
+      "version": "1.7.15",
+      "sha256": "39a5d72485964963008232a10748ae336c43c9dcc7e307cf221fb05e82a5de6e",
+      "size": 12345564,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/On4hXZ7C#DPOoBc-ojudyGbm0ctM0-3HM8J00cb9mxhJPqDfP8rU"
+      }
+    },
+    {
+      "id": "qol-events-weather",
+      "name": "QOL Events & Weather",
+      "version": "1.0.5",
+      "sha256": "cf798b76e99f279c66cc66337067783c432ca9bf55db207ba675459e847c5afa",
+      "size": 4984224,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/ijJSiDZA#QisDZQzU-a5g1sJ7BsCgcDr_rqncYWx5f4JAUHtPbLo"
+      }
+    },
+    {
+      "id": "qol-grading-company",
+      "name": "QOL Grading Company",
+      "version": "1.2.2",
+      "sha256": "b752dabaab56dac9d14283abfe4800e79085245195c815ccc0500b31095a385e",
+      "size": 24555438,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/nzI0DTRL#-V4qzSYGXMKvDOTo2_U7j0PXAUMtxBbVEjebbNeqJug"
+      }
+    },
+    {
+      "id": "qol-purchase-overhaul",
+      "name": "Purchase Overhaul",
+      "version": "1.3.7",
+      "sha256": "843bf998d4f6f6ecc8711860159bd81ad9ccc85e825bab1155e9b72cdba599b9",
+      "size": 360369,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/Crxj0QIT#3JocFoDrKUta32vgD40lJDpdOkpGdrTcWeNzv3pW_-M"
+      }
+    },
+    {
+      "id": "qol-coop",
+      "name": "QOL Co-op",
+      "version": "1.0.9",
+      "sha256": "5c08f605e511280dfdd000174ab2e271dcb9df1e2943cc345cb54c1b29244c14",
+      "size": 965868,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/T7ojSJpS#V6Lo5NWZ_pjg2YnRkYw2h8mhbI-Z7WRCyASzNGMzBB4"
+      }
+    },
+    {
+      "id": "qol-shopos",
+      "name": "QOL ShopOS",
+      "version": "1.2.5",
+      "sha256": "61853c9642697f48ac3041f11b6e2e2d1295d29840a782a6a075d217a503d538",
+      "size": 22195678,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/jvRjBYSb#lxhs_fhUsl8SO7w2GW_AmLoQXixY9GO8_iF82eD1tUM"
+      }
+    },
+    {
+      "id": "qol-upgrades",
+      "name": "Upgrades",
+      "version": "1.0.6",
+      "sha256": "f39598941228b5c3a9a1578684616f57ed5a48ed1fb9159fb521ad6590e5de60",
+      "size": 3015811,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/i2B0mYhb#b8uLUq_wZs7Jo-pKDR3q-8naCrwrGoVtWMo96W2buq8"
+      }
+    },
+    {
+      "id": "qol-upstairs",
+      "name": "Upstairs",
+      "version": "1.4.12",
+      "sha256": "66ebd0c0fae4875d861f7d95f18953efec1f22c6937b1a0542fdd078c600696c",
+      "size": 654599,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/qvRCSLZC#51jbhZ0epPmrlANGqjbIZzIjYRU3IrlrsjSnDrYkrrk"
+      }
+    },
+    {
+      "id": "qol-pallet-delivery",
+      "name": "Pallet Delivery",
+      "version": "1.2.6",
+      "sha256": "130453dcda2f16c86075279821ffee7987d7a07c1048e83869decdaf5270f588",
+      "size": 115181,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/3i4CnJzK#tke71RyLzAeLCd5Z2aI8GgFsM7Ufo62k03kmezxLZnU"
+      }
+    },
+    {
+      "id": "nexus-867",
+      "name": "Collection Tracker",
+      "version": "3.1.5",
+      "sha256": "e5929d3d4e8606ced107d14c7e539b931d00f73b312f3b9b1402e771203cc92a",
+      "size": 728373412,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/L6JSja5S#4AyG9-sXtY6LidKHKar9UMjYw20oDWMMntlzMjf6FGE"
+      }
+    },
+    {
+      "id": "qol-cardgrade-overhaul",
+      "name": "CardGrade Overhaul",
+      "version": "1.3.1",
+      "sha256": "c8b5a63edb4d66d30142af2d6f3757f8bb29423f8af1f8d630a7cd0e38cbf317",
+      "size": 38445020,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/S2wkjKhb#RyGWaAj5VJCpaaj9RD0zQ_peDE1jQJ0BD1oHWgU4qG8"
+      }
+    },
+    {
+      "id": "qol-build",
+      "name": "Build",
+      "version": "1.0.11",
+      "sha256": "446e6722729bc6af7dba5176143a2a0e6299878281a4072ffacd6e032ad5e740",
+      "size": 107052,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/fv4kxBbQ#ZAy8wHFW1pTW91FdHYxO0W57Df-SgD246c6qU2mPiPg"
+      }
+    },
+    {
+      "id": "qolcardfactory-v1-0-0",
+      "name": "QOLCardFactory-v1.0.0",
+      "version": "1.0.0",
+      "sha256": "865bd1e3ece008a3ec516fcbb66afe277b2de930e389c4bef06021865020ebad",
+      "size": 116082773,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/u7pREbQb#Rq-eXFDAEmUk5bIJEQz9TPdqNUeHmxQ0LZBO8ireOPU"
       }
     }
   ]
