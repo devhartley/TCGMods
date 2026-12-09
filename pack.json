@@ -1,10 +1,10 @@
 {
   "format": 1,
   "name": "Our mod pack",
-  "version": "2.12",
+  "version": "2.13",
   "gameVersion": "1.03",
-  "notes": "Update on grade exchange for pristine",
-  "published": "2026-12-09T19:34:50.880Z",
+  "notes": "EPFL update + basement",
+  "published": "2026-12-09T19:59:05.935Z",
   "baseline": "2ee219d0-b871-42b6-b82a-c575561486d7",
   "mods": [
     {
@@ -185,20 +185,6 @@
       "source": {
         "type": "mega",
         "url": "https://mega.nz/file/Cywg1QAY#9UMEbkKyPPPI62BMP-ZGbLPppZ3IJXapkS_oLtE8EyU"
-      }
-    },
-    {
-      "id": "nexus-496",
-      "name": "Enhanced Prefab Loader",
-      "version": "6.7.1",
-      "fileName": "EnhancedPrefabLoader",
-      "fileCategory": "MAIN",
-      "nexusMod": 496,
-      "sha256": "9c3742d46096e92e0204e4a8bbc21a5153aebc59937a528a947670745ec08b94",
-      "size": 294915,
-      "source": {
-        "type": "mega",
-        "url": "https://mega.nz/file/zmRGQa7I#3ZYTQK0KYXkdHVCV_p6pXe_gaZZDmVUOJHpVmbBdssE"
       }
     },
     {
@@ -1018,6 +1004,28 @@
       "source": {
         "type": "mega",
         "url": "https://mega.nz/file/u7pREbQb#Rq-eXFDAEmUk5bIJEQz9TPdqNUeHmxQ0LZBO8ireOPU"
+      }
+    },
+    {
+      "id": "nexus-496",
+      "name": "Enhanced Prefab Loader",
+      "version": "6.9.0",
+      "sha256": "e67af8796916d1aeaefb9718e457e5c12c64d6bcb78b91641763642ce146770b",
+      "size": 297084,
+      "source": {
+        "type": "mega",
+        "url": "https://mega.nz/file/H6RDRQCR#tkt4aMpxMB9958Tl0v3O2WixkxC1oW9Aq3L3ig_d5Sg"
+      }
+    },
+    {
+      "id": "qol-basement",
+      "name": "Basement",
+      "version": "1.1.8",
+      "sha256": "651b38110fa5a02b7de4625f2679075ad0f08a3c4e7244291bc7c781f7ae8ff7",
+      "size": 281333,
+      "source": {
+        "type": "qol",
+        "id": "basement"
       }
     }
   ]
